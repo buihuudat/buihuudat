@@ -1,8 +1,8 @@
 {
   "weather": {
     "temp": 25,
-    "code": 81,
-    "day": false,
+    "code": 55,
+    "day": true,
     "wind": 8
   },
   "github": {
@@ -10,13 +10,13 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-11-28T15:06:11Z",
+    "last_push": "2026-11-28T23:24:12Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Audible removes download option for purchased audiobooks",
-    "score": 478,
-    "comments": 198
+    "title": "PocketBase has moved off GitHub",
+    "score": 57,
+    "comments": 27
   },
   "quote": {
     "text": "High thoughts must have high language.",
