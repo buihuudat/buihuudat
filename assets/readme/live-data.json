@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 1,
-    "day": true,
-    "wind": 6
+    "temp": 25,
+    "code": 81,
+    "day": false,
+    "wind": 8
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-11-28T06:40:44Z",
+    "last_push": "2026-11-28T15:06:11Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "score": 186,
-    "comments": 27
+    "title": "Audible removes download option for purchased audiobooks",
+    "score": 478,
+    "comments": 198
   },
   "quote": {
     "text": "High thoughts must have high language.",
