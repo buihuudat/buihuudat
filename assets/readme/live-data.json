@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 29,
-    "code": 80,
-    "day": true,
-    "wind": 4
+    "temp": 26,
+    "code": 1,
+    "day": false,
+    "wind": 3
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-11-29T05:59:59Z",
+    "last_push": "2026-11-29T15:07:21Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Attention Kmart shoppers – music played over the store PA",
-    "score": 213,
-    "comments": 59
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "score": 64,
+    "comments": 11
   },
   "quote": {
     "text": "My definition of success is control.",
