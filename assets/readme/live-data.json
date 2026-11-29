@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 25,
-    "code": 55,
+    "temp": 29,
+    "code": 80,
     "day": true,
-    "wind": 8
+    "wind": 4
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-11-28T23:24:12Z",
+    "last_push": "2026-11-29T05:59:59Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "PocketBase has moved off GitHub",
-    "score": 57,
-    "comments": 27
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "score": 213,
+    "comments": 59
   },
   "quote": {
-    "text": "High thoughts must have high language.",
-    "author": "Aristophanes"
+    "text": "My definition of success is control.",
+    "author": "Kenneth Branagh"
   }
 }
