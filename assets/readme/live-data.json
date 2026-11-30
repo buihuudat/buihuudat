@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 26,
+    "temp": 32,
     "code": 1,
-    "day": false,
-    "wind": 3
+    "day": true,
+    "wind": 9
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-11-29T23:43:44Z",
+    "last_push": "2026-11-30T06:40:42Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-    "score": 250,
-    "comments": 141
+    "title": "Sudoku's Hidden Rule",
+    "score": 169,
+    "comments": 71
   },
   "quote": {
     "text": "One never does wrong by doing right.",
