@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 27,
-    "code": 0,
+    "temp": 28,
+    "code": 3,
     "day": false,
-    "wind": 0
+    "wind": 2
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-01T14:44:12Z",
+    "last_push": "2026-12-02T01:19:22Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Advent of Code 2026",
-    "score": 381,
-    "comments": 173
+    "title": "Objections to \"AI\"",
+    "score": 126,
+    "comments": 94
   },
   "quote": {
-    "text": "He who knows how to wait need make no concessions.",
-    "author": "Sigmund Freud"
+    "text": "Absurdity is the ecstasy of intellectualism.",
+    "author": "Criss Jami"
   }
 }
