@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 32,
-    "code": 2,
-    "day": true,
-    "wind": 5
+    "temp": 26,
+    "code": 0,
+    "day": false,
+    "wind": 4
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-04T07:32:56Z",
+    "last_push": "2026-12-04T20:21:51Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Intellectual Debt After Generative AI",
-    "score": 132,
-    "comments": 93
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "score": 543,
+    "comments": 355
   },
   "quote": {
     "text": "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.",
