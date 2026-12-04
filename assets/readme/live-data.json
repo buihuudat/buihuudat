@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 1,
-    "day": false,
-    "wind": 2
+    "temp": 32,
+    "code": 2,
+    "day": true,
+    "wind": 5
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-03T06:20:25Z",
+    "last_push": "2026-12-04T07:32:56Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-    "score": 322,
-    "comments": 97
+    "title": "Intellectual Debt After Generative AI",
+    "score": 132,
+    "comments": 93
   },
   "quote": {
-    "text": "Absurdity is the ecstasy of intellectualism.",
-    "author": "Criss Jami"
+    "text": "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.",
+    "author": "Miguel de Cervantes"
   }
 }
