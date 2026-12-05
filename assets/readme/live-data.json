@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 32,
+    "temp": 29,
     "code": 3,
-    "day": true,
-    "wind": 5
+    "day": false,
+    "wind": 7
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-04T20:50:19Z",
+    "last_push": "2026-12-05T08:10:11Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "score": 211,
-    "comments": 76
+    "title": "Attention Costs $100k",
+    "score": 117,
+    "comments": 48
   },
   "quote": {
     "text": "From morning till night, we should never rely on a single thing.",
