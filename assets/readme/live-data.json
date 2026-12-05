@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 0,
-    "day": false,
-    "wind": 4
+    "temp": 32,
+    "code": 3,
+    "day": true,
+    "wind": 5
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-04T20:21:51Z",
+    "last_push": "2026-12-04T20:50:19Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "score": 543,
-    "comments": 355
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "score": 211,
+    "comments": 76
   },
   "quote": {
-    "text": "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.",
-    "author": "Miguel de Cervantes"
+    "text": "From morning till night, we should never rely on a single thing.",
+    "author": "Huang Po"
   }
 }
