@@ -1,7 +1,7 @@
 {
   "weather": {
-    "temp": 28,
-    "code": 1,
+    "temp": 25,
+    "code": 53,
     "day": false,
     "wind": 5
   },
@@ -10,13 +10,13 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-06T07:55:31Z",
+    "last_push": "2026-12-06T15:23:53Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "score": 218,
-    "comments": 43
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "score": 598,
+    "comments": 225
   },
   "quote": {
     "text": "A leader leads by example, not by force.",
