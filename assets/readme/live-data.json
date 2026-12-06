@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 27,
-    "code": 3,
-    "day": false,
-    "wind": 6
+    "temp": 30,
+    "code": 51,
+    "day": true,
+    "wind": 3
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-05T19:55:17Z",
+    "last_push": "2026-12-05T20:28:36Z",
     "last_lang": "CSS"
   },
   "hn": {
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "score": 491,
-    "comments": 410
+    "score": 921,
+    "comments": 666
   },
   "quote": {
-    "text": "From morning till night, we should never rely on a single thing.",
-    "author": "Huang Po"
+    "text": "A leader leads by example, not by force.",
+    "author": "Sun Tzu"
   }
 }
