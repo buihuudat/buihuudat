@@ -1,8 +1,8 @@
 {
   "weather": {
-    "temp": 25,
-    "code": 53,
-    "day": false,
+    "temp": 30,
+    "code": 2,
+    "day": true,
     "wind": 5
   },
   "github": {
@@ -10,16 +10,16 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-06T15:23:53Z",
+    "last_push": "2026-12-06T23:57:26Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-    "score": 598,
-    "comments": 225
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "score": 796,
+    "comments": 290
   },
   "quote": {
-    "text": "A leader leads by example, not by force.",
-    "author": "Sun Tzu"
+    "text": "The salvation of the world lies in the human heart.",
+    "author": "Vaclav Havel"
   }
 }
