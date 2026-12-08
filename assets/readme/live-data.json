@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 30,
-    "code": 2,
+    "temp": 32,
+    "code": 51,
     "day": true,
-    "wind": 5
+    "wind": 9
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-07T08:42:45Z",
+    "last_push": "2026-12-08T01:20:32Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "RCE Exploit in TeamViewer",
-    "score": 161,
-    "comments": 37
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "score": 468,
+    "comments": 106
   },
   "quote": {
     "text": "The salvation of the world lies in the human heart.",
