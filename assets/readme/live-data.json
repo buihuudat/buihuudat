@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 34,
-    "code": 1,
-    "day": true,
-    "wind": 6
+    "temp": 27,
+    "code": 3,
+    "day": false,
+    "wind": 1
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-09T03:17:16Z",
+    "last_push": "2026-12-09T20:00:43Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Anneal – Formal verification for Rust programs in Lean 4",
-    "score": 141,
-    "comments": 45
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "score": 333,
+    "comments": 93
   },
   "quote": {
-    "text": "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.",
-    "author": "Earl Nightingale"
+    "text": "Stop wasting time defending your problems and work on addressing them instead.",
+    "author": "Celestine Chua"
   }
 }
