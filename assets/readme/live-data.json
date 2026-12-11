@@ -1,6 +1,6 @@
 {
   "weather": {
-    "temp": 35,
+    "temp": 27,
     "code": 0,
     "day": true,
     "wind": 4
@@ -10,16 +10,16 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-10T14:40:43Z",
+    "last_push": "2026-12-11T15:30:34Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Is your son an open source AI hacker?",
-    "score": 34,
-    "comments": 8
+    "title": "GPT-6.3 Astra",
+    "score": 923,
+    "comments": 521
   },
   "quote": {
-    "text": "It's much better to do good in a way that no one knows anything about it.",
-    "author": "Leo Tolstoy"
+    "text": "Nothing is really work unless you would rather be doing something else.",
+    "author": "James Matthew Barrie"
   }
 }
