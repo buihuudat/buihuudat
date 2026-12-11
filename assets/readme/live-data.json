@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 34,
-    "code": 1,
+    "temp": 35,
+    "code": 0,
     "day": true,
-    "wind": 6
+    "wind": 4
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-09T20:56:51Z",
+    "last_push": "2026-12-10T14:40:43Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Run iOS 27 as an App on Android",
-    "score": 235,
-    "comments": 84
+    "title": "Is your son an open source AI hacker?",
+    "score": 34,
+    "comments": 8
   },
   "quote": {
     "text": "It's much better to do good in a way that no one knows anything about it.",
