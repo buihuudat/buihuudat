@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 27,
+    "temp": 29,
     "code": 0,
-    "day": true,
-    "wind": 4
+    "day": false,
+    "wind": 6
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-11T15:30:34Z",
+    "last_push": "2026-12-12T13:55:39Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "GPT-6.3 Astra",
-    "score": 923,
-    "comments": 521
+    "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+    "score": 129,
+    "comments": 78
   },
   "quote": {
-    "text": "Nothing is really work unless you would rather be doing something else.",
-    "author": "James Matthew Barrie"
+    "text": "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.",
+    "author": "Andrew Carnegie"
   }
 }
