@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 36,
+    "temp": 28,
     "code": 3,
-    "day": true,
-    "wind": 11
+    "day": false,
+    "wind": 7
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-12T21:37:54Z",
+    "last_push": "2026-12-13T13:41:04Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "I found re-used images in Alzheimer's papers",
-    "score": 445,
-    "comments": 205
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "score": 142,
+    "comments": 45
   },
   "quote": {
     "text": "To become what you are not, behave as you do not.",
