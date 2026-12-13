@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 29,
-    "code": 0,
-    "day": false,
-    "wind": 6
+    "temp": 36,
+    "code": 3,
+    "day": true,
+    "wind": 11
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-12T13:55:39Z",
+    "last_push": "2026-12-12T21:37:54Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-    "score": 129,
-    "comments": 78
+    "title": "I found re-used images in Alzheimer's papers",
+    "score": 445,
+    "comments": 205
   },
   "quote": {
-    "text": "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.",
-    "author": "Andrew Carnegie"
+    "text": "To become what you are not, behave as you do not.",
+    "author": "T.S. Eliot"
   }
 }
