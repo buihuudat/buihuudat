@@ -1,7 +1,7 @@
 {
   "weather": {
-    "temp": 28,
-    "code": 3,
+    "temp": 29,
+    "code": 0,
     "day": false,
     "wind": 7
   },
@@ -10,16 +10,16 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-13T13:41:04Z",
+    "last_push": "2026-12-14T12:50:28Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "score": 142,
-    "comments": 45
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "score": 413,
+    "comments": 187
   },
   "quote": {
-    "text": "To become what you are not, behave as you do not.",
-    "author": "T.S. Eliot"
+    "text": "A goal is a dream with a deadline.",
+    "author": "Napoleon Hill"
   }
 }
