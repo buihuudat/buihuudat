@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 29,
-    "code": 0,
+    "temp": 32,
+    "code": 3,
     "day": false,
-    "wind": 7
+    "wind": 5
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-14T12:50:28Z",
+    "last_push": "2026-12-15T00:39:25Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "score": 413,
-    "comments": 187
+    "title": "Principles of Loop Engineering",
+    "score": 22,
+    "comments": 3
   },
   "quote": {
     "text": "A goal is a dream with a deadline.",
