@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 34,
+    "temp": 28,
     "code": 3,
-    "day": true,
-    "wind": 7
+    "day": false,
+    "wind": 5
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-16T01:57:04Z",
+    "last_push": "2026-12-16T16:45:05Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "score": 437,
-    "comments": 91
+    "title": "Gemini Titanium",
+    "score": 205,
+    "comments": 92
   },
   "quote": {
     "text": "A dream you dream alone is only a dream. A dream you dream together is reality.",
