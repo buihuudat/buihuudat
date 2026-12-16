@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 32,
+    "temp": 34,
     "code": 3,
-    "day": false,
-    "wind": 5
+    "day": true,
+    "wind": 7
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-15T00:39:25Z",
+    "last_push": "2026-12-16T01:57:04Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Principles of Loop Engineering",
-    "score": 22,
-    "comments": 3
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "score": 437,
+    "comments": 91
   },
   "quote": {
-    "text": "A goal is a dream with a deadline.",
-    "author": "Napoleon Hill"
+    "text": "A dream you dream alone is only a dream. A dream you dream together is reality.",
+    "author": "Yoko Ono"
   }
 }
