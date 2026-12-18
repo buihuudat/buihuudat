@@ -1,8 +1,8 @@
 {
   "weather": {
-    "temp": 34,
-    "code": 51,
-    "day": true,
+    "temp": 28,
+    "code": 3,
+    "day": false,
     "wind": 4
   },
   "github": {
@@ -10,13 +10,13 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-18T05:42:12Z",
+    "last_push": "2026-12-18T12:01:36Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "The Hacker News community in your city",
-    "score": 341,
-    "comments": 91
+    "title": "Long Live Anna's Archive",
+    "score": 712,
+    "comments": 201
   },
   "quote": {
     "text": "Start the day with love, spend the day with love, fill the day with love and end the day with love.",
