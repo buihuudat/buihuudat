@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 34,
-    "code": 51,
-    "day": true,
-    "wind": 8
+    "temp": 30,
+    "code": 1,
+    "day": false,
+    "wind": 5
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-20T03:55:46Z",
+    "last_push": "2026-12-20T11:41:17Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "score": 103,
-    "comments": 39
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "score": 91,
+    "comments": 45
   },
   "quote": {
     "text": "Health is the greatest of all possessions.",
