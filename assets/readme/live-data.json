@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 26,
-    "code": 2,
-    "day": false,
-    "wind": 1
+    "temp": 34,
+    "code": 51,
+    "day": true,
+    "wind": 8
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-19T20:54:47Z",
+    "last_push": "2026-12-20T03:55:46Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-    "score": 566,
-    "comments": 215
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "score": 103,
+    "comments": 39
   },
   "quote": {
-    "text": "Others have seen what is and asked why. I have seen what could be and asked why not",
-    "author": "Pablo Picasso"
+    "text": "Health is the greatest of all possessions.",
+    "author": "Jonathan Swift"
   }
 }
