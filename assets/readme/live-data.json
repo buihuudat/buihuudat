@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 27,
-    "code": 3,
-    "day": false,
-    "wind": 13
+    "temp": 26,
+    "code": 2,
+    "day": true,
+    "wind": 10
   },
   "github": {
     "stars": 41,
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-21T14:19:47Z",
+    "last_push": "2026-12-22T00:06:06Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "score": 124,
-    "comments": 39
+    "title": "Opus 5.6 can't write a tokenizer",
+    "score": 317,
+    "comments": 79
   },
   "quote": {
-    "text": "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.",
-    "author": "Mother Teresa"
+    "text": "Facts are the enemy of truth.",
+    "author": "Miguel de Cervantes"
   }
 }
