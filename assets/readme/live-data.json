@@ -1,8 +1,8 @@
 {
   "weather": {
-    "temp": 33,
-    "code": 51,
-    "day": true,
+    "temp": 27,
+    "code": 3,
+    "day": false,
     "wind": 4
   },
   "github": {
@@ -10,13 +10,13 @@
     "repos": 114,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-23T06:21:22Z",
+    "last_push": "2026-12-23T13:09:45Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Moonshot Kimi 3.2 Flash",
-    "score": 119,
-    "comments": 17
+    "title": "Shellvetica",
+    "score": 342,
+    "comments": 71
   },
   "quote": {
     "text": "You are not only responsible for what you say, but also for what you do not say.",
