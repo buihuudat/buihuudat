@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 31,
-    "code": 0,
-    "day": true,
-    "wind": 6
+    "temp": 27,
+    "code": 3,
+    "day": false,
+    "wind": 4
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-25T06:39:06Z",
+    "last_push": "2026-12-25T13:06:50Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Open-source AI backers are organizing for a Washington fight",
-    "score": 1586,
-    "comments": 546
+    "title": "Found a backdoor on my NixOS laptop",
+    "score": 352,
+    "comments": 222
   },
   "quote": {
     "text": "Change is hardest at the beginning, messiest in the middle and best at the end.",
