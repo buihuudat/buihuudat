@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 31,
-    "code": 80,
+    "temp": 28,
+    "code": 1,
     "day": true,
-    "wind": 9
+    "wind": 6
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-24T13:17:56Z",
+    "last_push": "2026-12-24T22:30:56Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "score": 242,
-    "comments": 108
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "score": 960,
+    "comments": 351
   },
   "quote": {
-    "text": "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.",
-    "author": "Eric Hoffer"
+    "text": "Change is hardest at the beginning, messiest in the middle and best at the end.",
+    "author": "Robin Sharma"
   }
 }
