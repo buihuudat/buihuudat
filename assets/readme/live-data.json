@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 25,
-    "code": 0,
+    "temp": 24,
+    "code": 3,
     "day": false,
-    "wind": 15
+    "wind": 12
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-26T12:30:12Z",
+    "last_push": "2026-12-26T21:25:30Z",
     "last_lang": "CSS"
   },
   "hn": {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "score": 159,
-    "comments": 68
+    "score": 580,
+    "comments": 238
   },
   "quote": {
     "text": "Preoccupied with a single leaf you won't see the tree.",
