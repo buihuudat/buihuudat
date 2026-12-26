@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 32,
-    "code": 51,
-    "day": true,
-    "wind": 16
+    "temp": 25,
+    "code": 0,
+    "day": false,
+    "wind": 15
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-26T06:21:57Z",
+    "last_push": "2026-12-26T12:30:12Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Freenet 1.0",
-    "score": 1106,
-    "comments": 372
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "score": 159,
+    "comments": 68
   },
   "quote": {
     "text": "Preoccupied with a single leaf you won't see the tree.",
