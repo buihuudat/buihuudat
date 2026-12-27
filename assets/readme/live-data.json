@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 27,
+    "temp": 22,
     "code": 2,
     "day": false,
-    "wind": 10
+    "wind": 9
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-27T12:43:08Z",
+    "last_push": "2026-12-27T13:14:48Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-    "score": 130,
-    "comments": 34
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "score": 214,
+    "comments": 49
   },
   "quote": {
     "text": "It's your life-but only if you make it so.",
