@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 22,
-    "code": 2,
-    "day": false,
-    "wind": 9
+    "temp": 23,
+    "code": 3,
+    "day": true,
+    "wind": 7
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-27T13:14:48Z",
+    "last_push": "2026-12-27T21:54:45Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "score": 214,
-    "comments": 49
+    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "score": 982,
+    "comments": 454
   },
   "quote": {
-    "text": "It's your life-but only if you make it so.",
-    "author": "Eleanor Roosevelt"
+    "text": "It is the power of thought that gives man power over nature.",
+    "author": "Hans Christian Andersen"
   }
 }
