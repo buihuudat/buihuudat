@@ -1,22 +1,22 @@
 {
   "weather": {
-    "temp": 34,
-    "code": 1,
-    "day": true,
-    "wind": 6
+    "temp": 27,
+    "code": 3,
+    "day": false,
+    "wind": 4
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-29T06:12:37Z",
+    "last_push": "2026-12-29T14:36:54Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Removing a fraud prevention test from Claude",
-    "score": 394,
-    "comments": 266
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "score": 735,
+    "comments": 411
   },
   "quote": {
     "text": "The difference between winning and losing is most often not quitting.",
