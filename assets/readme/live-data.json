@@ -1,8 +1,8 @@
 {
   "weather": {
-    "temp": 27,
+    "temp": 24,
     "code": 3,
-    "day": false,
+    "day": true,
     "wind": 4
   },
   "github": {
@@ -10,13 +10,13 @@
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-29T14:36:54Z",
+    "last_push": "2026-12-29T23:08:12Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-    "score": 735,
-    "comments": 411
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "score": 531,
+    "comments": 190
   },
   "quote": {
     "text": "The difference between winning and losing is most often not quitting.",
