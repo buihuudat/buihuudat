@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 22,
-    "code": 3,
-    "day": false,
-    "wind": 9
+    "temp": 34,
+    "code": 1,
+    "day": true,
+    "wind": 6
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-28T15:39:48Z",
+    "last_push": "2026-12-29T06:12:37Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "Time to DeClaude",
-    "score": 552,
-    "comments": 100
+    "title": "Removing a fraud prevention test from Claude",
+    "score": 394,
+    "comments": 266
   },
   "quote": {
-    "text": "It is the power of thought that gives man power over nature.",
-    "author": "Hans Christian Andersen"
+    "text": "The difference between winning and losing is most often not quitting.",
+    "author": "Walt Disney"
   }
 }
