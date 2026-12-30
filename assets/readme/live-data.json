@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 24,
+    "temp": 33,
     "code": 3,
     "day": true,
-    "wind": 4
+    "wind": 6
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2026-12-29T23:08:12Z",
+    "last_push": "2026-12-30T05:18:02Z",
     "last_lang": "CSS"
   },
   "hn": {
     "title": "A 26-year-old glibc bug that gives you root without a password",
-    "score": 531,
-    "comments": 190
+    "score": 961,
+    "comments": 394
   },
   "quote": {
-    "text": "The difference between winning and losing is most often not quitting.",
-    "author": "Walt Disney"
+    "text": "Failure is feedback. Learn from it and move on.",
+    "author": "Jack Butcher"
   }
 }
