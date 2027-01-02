@@ -1,25 +1,25 @@
 {
   "weather": {
-    "temp": 25,
+    "temp": 34,
     "code": 3,
     "day": true,
-    "wind": 6
+    "wind": 2
   },
   "github": {
     "stars": 41,
     "repos": 115,
     "followers": 6,
     "last_repo": "buihuudat",
-    "last_push": "2027-01-01T23:16:47Z",
+    "last_push": "2027-01-02T05:08:08Z",
     "last_lang": "CSS"
   },
   "hn": {
-    "title": "TRELLIS.3",
-    "score": 612,
-    "comments": 205
+    "title": "Stewart Brand has died",
+    "score": 302,
+    "comments": 50
   },
   "quote": {
-    "text": "Most people achieved their greatest success one step beyond what looked like their greatest failure.",
-    "author": "Brian Tracy"
+    "text": "The less people know, the more stubbornly they know it.",
+    "author": "Osho"
   }
 }
